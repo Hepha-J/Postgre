@@ -1,5 +1,9 @@
 {
-    "php": {
-      "version": "8.4"
-    }
+    "php_version": "8.4",
+    "buildAptPackages": [
+      "bison",
+      "re2c",
+      "libxml2-dev",
+      "libsqlite3-dev"
+    ]
   }
